@@ -21,6 +21,37 @@ Windows 10 / 11 で AI 駆動開発を始めるための手順です。**プロ�
 スタートメニューで「ターミナル」（Windows Terminal）と検索して開きます。Windows 10 で見つからない場合は、Microsoft Store から「Windows Terminal」を入れてください。
 以降のコマンドは、ここ（PowerShell）にコピー＆ペーストして Enter で実行します。**管理者として実行する必要はありません**（WSL2 の手順だけは例外です）。
 
+## パソコンの種類（arm64 / x64）を確認する
+
+アプリをダウンロードするとき、パソコンの頭脳にあたる部品（**プロセッサ**）の種類によって、選ぶファイルが分かれていることがあります。最初に確認しておくと迷いません。
+
+**画面で確認する（おすすめ）**
+
+1. スタートメニューから「設定」を開きます
+2. 「システム」→「バージョン情報」（Windows 10 では「詳細情報」）を開きます
+3. 「デバイスの仕様」にある「**システムの種類**」を見ます
+
+| 表示 | あなたのパソコン | ダウンロードで選ぶもの |
+|---|---|---|
+| 「64 ビット オペレーティング システム、**x64 ベース プロセッサ**」 | x64（Intel・AMD のプロセッサ） | `x64`・`amd64`・`x86_64` と書かれたもの |
+| 「64 ビット オペレーティング システム、**ARM ベース プロセッサ**」 | arm64（Snapdragon などのプロセッサ） | `arm64`・`aarch64` と書かれたもの |
+
+**ターミナルで確認する**
+
+```powershell
+$env:PROCESSOR_ARCHITECTURE
+```
+
+| 表示 | あなたのパソコン |
+|---|---|
+| `AMD64` | x64（Intel のプロセッサでもこう表示されます） |
+| `ARM64` | arm64 |
+
+- 種類が書かれていないファイルは、多くの場合 x64 用です。arm64 のパソコンでは、`arm64` 用があればそちらを選びます
+- `winget install ...` や `irm ... | iex` のように**コマンドで入れるもの**は、ほとんどの場合、自動で合うものが選ばれます
+- 画面とコマンドの結果が違う場合は、画面での確認を優先してください
+- 「32 ビット オペレーティング システム」や `x86` と表示される場合は、古いパソコンの可能性があります。入れられないツールがあるので、AI か詳しい人に相談してください
+
 ---
 
 ## 基本コース（全員）
@@ -33,7 +64,7 @@ Git は「ファイルの変更履歴を残す仕組み」です。**AI が変�
 winget install --id Git.Git -e
 ```
 
-> `winget` が使えない場合は、[git-scm.com](https://git-scm.com/downloads/win) からインストーラーをダウンロードし、設定はすべて初期値のまま「Next」で進めます。
+> `winget` が使えない場合は、[git-scm.com](https://git-scm.com/downloads/win) からインストーラー（x64 用か arm64 用かは[パソコンの種類](#パソコンの種類arm64--x64を確認する)に合わせる）をダウンロードし、設定はすべて初期値のまま「Next」で進めます。
 
 **インストールしたら、ターミナルを一度閉じて開き直してください。**
 
@@ -125,7 +156,7 @@ Antigravity は、[配布ページ](https://antigravity.google/download)で使�
 irm https://antigravity.google/cli/install.ps1 | iex
 ```
 
-2. エディタでも使いたい場合は、配布ページから **Antigravity IDE (Standalone)** の Windows 版をダウンロードしてインストールします
+2. エディタでも使いたい場合は、配布ページから **Antigravity IDE (Standalone)** の Windows 版をダウンロードしてインストールします（種類が分かれている場合は、[パソコンの種類](#パソコンの種類arm64--x64を確認する)に合うものを選びます）
 3. ターミナルを開き直してから、次のコマンドで使い方が表示されれば OK です。初回は Google アカウントでログインします。Google AI Pro / Ultra（Google One）を契約している場合は、**契約している Google アカウント**でログインします（[料金プランについて](01-choose-agent.md#antigravity-の料金プランはgoogle-ai-pro--ultra)）
 
 ```powershell
@@ -183,7 +214,7 @@ copilot
 
 ### 3. Orca を入れる
 
-[onOrca.dev/download](https://onorca.dev/download) または [GitHub Releases](https://github.com/stablyai/orca/releases) から Windows 版（`.exe`）をダウンロードして実行します。
+[onOrca.dev/download](https://onorca.dev/download) または [GitHub Releases](https://github.com/stablyai/orca/releases) から Windows 版（`.exe`）をダウンロードして実行します。[パソコンの種類](#パソコンの種類arm64--x64を確認する)に合うものを選びます（GitHub Releases では、x64 は `orca-windows-setup.exe`、arm64 は `orca-windows-setup-arm64.exe`）。
 
 > Windows 向けの修正が RC（リリース候補）版にだけ入っている時期があります。うまく動かない場合は、Releases ページで最新の RC 版を試してください。
 
