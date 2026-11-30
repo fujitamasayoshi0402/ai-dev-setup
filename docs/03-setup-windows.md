@@ -41,11 +41,25 @@ winget install --id Git.Git -e
 git --version
 ```
 
-続けて、変更履歴に残す名前などを設定します（メールアドレスは、後で GitHub を使うときに変更できます）。
+続けて、変更履歴に残す名前とメールアドレスなどを設定します。
+
+**① 自分のものに書き換えてから実行する2行**（1行ずつコピーできます）
 
 ```powershell
 git config --global user.name "あなたの名前"
+```
+
+```powershell
 git config --global user.email "you@example.com"
+```
+
+- 書き換えるのは `"` と `"` の間だけです（例: `"Taro Yamada"`）。`"` は消さずに残します
+- コピーしたらメモ帳などに貼り付けて書き換え、それをターミナルに貼り付けると簡単です
+- メールアドレスは、後で GitHub を使うときに変更できます
+
+**② そのまま実行する3行**
+
+```powershell
 git config --global init.defaultBranch main
 git config --global core.autocrlf input
 git config --global core.longpaths true
@@ -53,6 +67,13 @@ git config --global core.longpaths true
 
 - `core.autocrlf input` … 改行コードを揃えて、Mac のメンバーとのトラブルを防ぎます
 - `core.longpaths true` … 長いファイル名でのエラーを防ぎます
+
+設定できたか確認します。書き換えた名前とメールアドレスが表示されれば OK です。
+
+```powershell
+git config --global user.name
+git config --global user.email
+```
 
 > Git のコマンドを覚える必要はありません。「ここまでの変更を保存して（コミットして）」「さっきの状態に戻して」と AI に頼めば操作してくれます。
 
@@ -199,9 +220,13 @@ gh auth setup-git
 
 3. 変更履歴のメールアドレスを、GitHub の非公開用アドレスに変更（公開リポジトリでメールアドレスを出さないため）
    - GitHub の Settings → Emails にある `xxxx+ユーザー名@users.noreply.github.com` を使います
+   - 次の1行目は、`"` の間を自分のアドレスに書き換えてから実行します。2行目はそのまま実行します
 
 ```powershell
 git config --global user.email "xxxx+ユーザー名@users.noreply.github.com"
+```
+
+```powershell
 git config --global push.autoSetupRemote true
 ```
 
