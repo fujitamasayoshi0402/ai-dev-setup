@@ -40,7 +40,7 @@
 | 「〇〇（企画書・ブログ・SNS など）を手伝って」 | AI 仕事部屋を持っていればそこで頼むよう案内する。まだなければ部屋を作ることを提案する。頼み方は `docs/06-recipes.md` を参考にする |
 | 「セットアップを手伝って」 | `docs/02-setup-mac.md` または `docs/03-setup-windows.md` の基本コースを順に案内する |
 | 「雛形から〇〇を作って」 | スキル `create-from-template`（`.agents/skills/create-from-template/SKILL.md`）の手順に従う |
-| 「〇〇のスキルを取り込んで」 | スキル `import-skill`（`.agents/skills/import-skill/SKILL.md`）の手順に従う |
+| 「〇〇のスキルを取り込んで」 | スキル `import-skill`（`.agents/skills/import-skill/SKILL.md`）の手順に従う。取り込み先は利用者のプロジェクトにし、このガイド本体には入れない（入れる場合は了承を得る） |
 | 「引き継ぎメモを作って」「HANDOFF.md を読んで続けて」 | スキル `handoff`（`.agents/skills/handoff/SKILL.md`）の手順に従う |
 | 「AGENTS.md の書き方を教えて」「AGENTS.md を見直して」 | `docs/08-agents-md.md` のチェックリストと「よくある失敗」に沿って説明・指摘する。見直しでは、実在しないコマンドやフォルダがないかも確認する |
 | 「このガイドを最新にして」 | `git worktree list` の最初の行で本体（`main`）の場所を確認し、**本体で**更新する。本体に未コミットの変更がないか確認してから `git pull` する（変更があれば先に利用者に確認する）。今いるのが worktree の場合は古いままなので、更新後は本体か、新しく作った worktree で読み進めるよう伝える |

@@ -15,10 +15,10 @@
 ```
 ~/orca/
 ├── projects/                 # 各プロジェクトの本体（main ブランチ）
-│   ├── ai-dev-setup/         # このガイド（雛形の置き場所）
+│   ├── ai-dev-setup/         # このガイド（雛形の置き場所。本体でそのまま使う）
 │   ├── my-app/               # 雛形 new-project から作ったプロジェクト
 │   ├── my-vault/             # 雛形 obsidian-vault から作った保管庫（任意）
-│   └── my-workroom/          # 雛形 ai-workroom から作った AI 仕事部屋（任意）
+│   └── my-workroom/          # 雛形 ai-workroom から作った AI 仕事部屋（任意。本体でそのまま使う）
 └── workspaces/               # worktree（タスクごとの作業フォルダ）
     ├── my-app/
     │   ├── login-page/       # feature ブランチ
@@ -35,6 +35,8 @@
 | パスに空白を入れない（特に Windows） | ツールによってはエラーになる |
 
 > Windows の場合は `C:\dev\orca\projects\...` のように短いパスを推奨します。
+
+> **この表のルールは、アプリ・サイトなど「プログラムを使うもの」を作るプロジェクトの話です。** [AI 仕事部屋](05-ai-workroom.md)（`my-workroom`）と、このガイド（`ai-dev-setup`）は、記録を1か所に貯めたり最新版に更新したりするため、worktree を作らず**本体でそのまま**使います（[04 の 4](04-orca.md#4-このガイドを手元に置いてai-に案内してもらう)・[05 の 2](05-ai-workroom.md#2-部屋で-ai-を起動する5分)）。
 
 Orca を使わずに手動で worktree を作る場合（作成 → 一覧 → 削除）：
 

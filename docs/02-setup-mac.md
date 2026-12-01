@@ -196,6 +196,9 @@ copilot
 echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
 ```
 
+- 実行したら、**ターミナルを閉じて開き直して**ください
+- このコマンドは**1回だけ**実行します（くり返すと、同じ設定が何度も書き足されてしまいます）
+
 ### 3. Orca を入れる
 
 [onOrca.dev/download](https://onorca.dev/download) から DMG をダウンロードします。Apple Silicon 用と Intel 用に分かれているので、[パソコンの種類](#パソコンの種類arm64--x64を確認する)に合うものを選びます（[GitHub Releases](https://github.com/stablyai/orca/releases) では、Apple Silicon は `orca-macos-arm64.dmg`、Intel は `orca-macos-x64.dmg`）。
@@ -208,10 +211,30 @@ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
 git --version
 ```
 
-続けて、入れたエージェントのコマンドを実行します（Claude Code なら `claude --version`、Codex なら `codex --version`、Antigravity なら `agy --help`、GitHub Copilot なら `copilot --version`）。
+続けて、入れたエージェントのコマンドを実行します。バージョン（数字）や使い方が表示されれば OK です。
+
+Claude Code：
 
 ```zsh
 claude --version
+```
+
+Codex：
+
+```zsh
+codex --version
+```
+
+Antigravity：
+
+```zsh
+agy --help
+```
+
+GitHub Copilot：
+
+```zsh
+copilot --version
 ```
 
 ここまでできれば、AI 駆動開発を始められます。次は [04-orca.md](04-orca.md) へ進みます。
@@ -262,6 +285,7 @@ brew install gh
 
 ```zsh
 gh auth login
+gh auth setup-git
 ```
 
 ログインできたか確認します。
