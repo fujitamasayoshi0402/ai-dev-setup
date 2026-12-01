@@ -1,17 +1,20 @@
 <!-- nav-top -->
-[目次](../README.md#読む順番) ＞ ① はじめる ＞ **04 Orca のセットアップ**
+[目次](../README.md#目次全ページ) ＞ ① はじめる ＞ **04 Orca のセットアップ**
 <!-- /nav-top -->
 
 # Orca のセットアップ
 
 [Orca](https://github.com/stablyai/orca) は、**AI エージェントを画面から起動・管理する**ためのデスクトップアプリです。フォルダを登録して、ボタンからエージェントを起動できます。
 
+> **このページの前に**: [02 Mac セットアップ](02-setup-mac.md) または [03 Windows セットアップ](03-setup-windows.md) の「基本コース」で、Git と AI エージェントを入れておいてください。
+
 ## まず必要なのは2つだけ
 
-このガイドの基本の使い方（[AI 仕事部屋](05-ai-workroom.md)）で必要なのは、次の2つだけです。
+このガイドの基本の使い方（[AI 仕事部屋](05-ai-workroom.md)）で必要なのは、次のことだけです。
 
 1. **インストールと初期設定**（このページの 1・2）
 2. **フォルダを登録して、そのフォルダでエージェントを起動する**（このページの 3）
+3. **このガイドを手元に置いて登録し、AI に案内してもらう**（このページの 4）。次の 05 はこの状態から始めます
 
 このあと出てくる **worktree**（作業ごとに分身のフォルダを作る機能）は、アプリやサイトづくりで**複数の作業を同時に進める**ときの機能です。AI 仕事部屋や Obsidian の保管庫では使わず、フォルダそのものでエージェントを起動します。最初は読み飛ばしても大丈夫です。
 
@@ -108,7 +111,55 @@ orca repo add --path C:\dev\orca\projects\my-app
 
 Git で管理していない普通のフォルダは、最後に `--kind folder` を付けます。登録できたかは `orca repo list` で確認できます。
 
-## 4. worktree を作ってエージェントを起動
+## 4. このガイドを手元に置いて、AI に案内してもらう
+
+このガイド（`ai-dev-setup`）を自分のパソコンに置いて Orca に登録すると、**AI がガイド役**になり、このあとのページを一緒に進めてくれます。次の [05 AI 仕事部屋](05-ai-workroom.md) もこの状態から始めるので、ここで済ませておきます。**GitHub アカウントは不要です。**
+
+### 手元に置く
+
+[ディレクトリ構成](09-build-projects.md#1-推奨ディレクトリ構成)に合わせて、`orca/projects/` の下に置きます。ターミナルで次を実行します。
+
+Mac：
+
+```zsh
+mkdir -p ~/orca/projects ~/orca/workspaces
+cd ~/orca/projects
+git clone https://github.com/fujitamasayoshi0402/ai-dev-setup.git
+```
+
+Windows：
+
+```powershell
+mkdir C:\dev\orca\projects, C:\dev\orca\workspaces -Force
+cd C:\dev\orca\projects
+git clone https://github.com/fujitamasayoshi0402/ai-dev-setup.git
+```
+
+> うまくいかない場合は、GitHub のページ右上の「Code」→「Download ZIP」でダウンロードし、展開したフォルダを `ai-dev-setup` という名前で上の場所に置いても構いません。
+
+### Orca に登録して、AI に話しかける
+
+1. Orca の「Add project」で `orca/projects/ai-dev-setup` を選びます
+2. **作業フォルダ（worktree）は作らず、`ai-dev-setup` そのもので**エージェントを起動します
+3. 次のように話しかけてみてください
+
+```
+AI 仕事部屋を作って、最初の30分を一緒に進めて
+```
+
+```
+Orca の使い方を、最初から順番に教えて
+```
+
+```
+「worktree」がよくわからないので、たとえを使って教えて
+```
+
+AI は `docs/` の内容に沿って、1〜2ステップずつ案内してくれます（ルールは `AGENTS.md` に書いてあります）。このガイドは随時更新されるので、ときどき「このガイドを最新にして」と頼んでください（くわしくは [README の「最新版にする」](../README.md#最新版にする)）。
+
+> **ここまでで準備は完了です。** 次は [05 AI 仕事部屋](05-ai-workroom.md) へ進んでください。このあとの 5〜8（worktree など）は、アプリやサイトを作るときに読めば大丈夫です。
+
+## 5. worktree を作ってエージェントを起動
 
 GUI ではプロジェクトの「＋」から新しい workspace（worktree）を作成し、エージェントを選びます。
 
@@ -128,7 +179,7 @@ orca agent launch --agent <別のagent> --worktree name:login-page --prompt "こ
 
 GitHub を使っている場合は、`--issue 12` を付けると Issue の情報を参照しながら作業できます。
 
-## 5. 基本の作業フロー
+## 6. 基本の作業フロー
 
 ```mermaid
 flowchart TD
@@ -154,7 +205,7 @@ flowchart TD
    orca worktree rm --worktree name:feature-a
    ```
 
-## 6. よく使う CLI
+## 7. よく使う CLI
 
 | コマンド | 用途 |
 |---|---|
@@ -167,7 +218,7 @@ flowchart TD
 
 全コマンドは `orca --help`、エージェント向けのスキーマは `orca agent-context` で確認できます。
 
-## 7. Tips
+## 8. Tips
 
 - **並行数は 2〜3 から**。人間のレビューが追いつく数に抑えるのがコツです
 - **セットアップスクリプト**を設定しておくと、worktree 作成時に `npm install` や `.env` のコピーを自動実行できます
@@ -177,6 +228,6 @@ flowchart TD
 ---
 
 <!-- nav-bottom -->
-| ← 前へ: [02 Mac セットアップ](02-setup-mac.md) / [03 Windows セットアップ](03-setup-windows.md) | [目次](../README.md#読む順番) | 次へ: [05 AI 仕事部屋](05-ai-workroom.md) → |
+| ← 前へ: [02 Mac セットアップ](02-setup-mac.md) / [03 Windows セットアップ](03-setup-windows.md) | [目次](../README.md#目次全ページ) | 次へ: [05 AI 仕事部屋](05-ai-workroom.md) → |
 |:---|:---:|---:|
 <!-- /nav-bottom -->

@@ -1,5 +1,5 @@
 <!-- nav-top -->
-[目次](../README.md#読む順番) ＞ ④ 広げる ＞ **13 サブエージェントの使い方**
+[目次](../README.md#目次全ページ) ＞ ④ 広げる ＞ **13 サブエージェントの使い方**
 <!-- /nav-top -->
 
 # サブエージェントの使い方
@@ -119,6 +119,6 @@ description: 文章の誤字・言い回し・事実のまちがいをチェッ�
 ---
 
 <!-- nav-bottom -->
-| ← 前へ: [12 複数のエージェントを使う](12-multi-agent.md) | [目次](../README.md#読む順番) | 次へ: [14 Obsidian（任意）](14-obsidian-optional.md) → |
+| ← 前へ: [12 複数のエージェントを使う](12-multi-agent.md) | [目次](../README.md#目次全ページ) | 次へ: [14 Obsidian（任意）](14-obsidian-optional.md) → |
 |:---|:---:|---:|
 <!-- /nav-bottom -->
