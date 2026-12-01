@@ -20,6 +20,34 @@ macOS（Apple Silicon / Intel）で AI 駆動開発を始めるための手順�
 
 `⌘ + Space` で Spotlight を開き、「ターミナル」と入力して Enter を押します。以降のコマンドは、ここにコピー＆ペーストして Enter で実行します。
 
+## パソコンの種類（arm64 / x64）を確認する
+
+アプリをダウンロードするとき、パソコンの頭脳にあたる部品（**プロセッサ**）の種類によって、選ぶファイルが分かれていることがあります。最初に確認しておくと迷いません。
+
+**画面で確認する（おすすめ）**
+
+画面左上の Apple メニュー（りんごのマーク）→「この Mac について」を開きます。
+
+| 表示 | あなたの Mac | ダウンロードで選ぶもの |
+|---|---|---|
+| 「チップ」に **Apple M1・M2・M3** など | Apple Silicon（arm64） | `Apple Silicon`・`arm64`・`aarch64` と書かれたもの |
+| 「プロセッサ」に **Intel** | Intel（x64） | `Intel`・`x64`・`x86_64` と書かれたもの |
+
+**ターミナルで確認する**
+
+```zsh
+uname -m
+```
+
+| 表示 | あなたの Mac |
+|---|---|
+| `arm64` | Apple Silicon |
+| `x86_64` | Intel |
+
+- `universal`（ユニバーサル）と書かれたものは、どちらの Mac でも使えます
+- このページの `curl ...` や `brew install ...` のように**コマンドで入れるもの**は、ほとんどの場合、自動で合うものが選ばれます
+- 画面とコマンドの結果が違う場合は、画面での確認を優先してください
+
 ---
 
 ## 基本コース（全員）
@@ -119,7 +147,7 @@ Antigravity は、[配布ページ](https://antigravity.google/download)で使�
 curl -fsSL https://antigravity.google/cli/install.sh | bash
 ```
 
-2. エディタでも使いたい場合は、配布ページから **Antigravity IDE (Standalone)** の Mac 版をダウンロードしてインストールします
+2. エディタでも使いたい場合は、配布ページから **Antigravity IDE (Standalone)** の Mac 版をダウンロードしてインストールします（種類が分かれている場合は、[パソコンの種類](#パソコンの種類arm64--x64を確認する)に合うものを選びます）
 3. ターミナルを開き直してから、次のコマンドで使い方が表示されれば OK です。初回は Google アカウントでログインします。Google AI Pro / Ultra（Google One）を契約している場合は、**契約している Google アカウント**でログインします（[料金プランについて](01-choose-agent.md#antigravity-の料金プランはgoogle-ai-pro--ultra)）
 
 ```zsh
@@ -168,7 +196,7 @@ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
 
 ### 3. Orca を入れる
 
-[onOrca.dev/download](https://onorca.dev/download) から DMG をダウンロードします（Apple Silicon と Intel で分かれています。迷ったら画面左上の Apple メニュー → 「この Mac について」で「チップ」が Apple M〜 なら Apple Silicon）。
+[onOrca.dev/download](https://onorca.dev/download) から DMG をダウンロードします。Apple Silicon 用と Intel 用に分かれているので、[パソコンの種類](#パソコンの種類arm64--x64を確認する)に合うものを選びます（[GitHub Releases](https://github.com/stablyai/orca/releases) では、Apple Silicon は `orca-macos-arm64.dmg`、Intel は `orca-macos-x64.dmg`）。
 
 使い方は [04-orca.md](04-orca.md) を参照してください。
 

@@ -49,11 +49,11 @@ Claude Code・Codex・Antigravity・GitHub Copilot など、ターミナルで�
 brew install --cask stablyai/orca/orca
 ```
 
-または [onOrca.dev/download](https://onorca.dev/download) / [GitHub Releases](https://github.com/stablyai/orca/releases) から DMG（Apple Silicon / Intel）をダウンロード。
+または [onOrca.dev/download](https://onorca.dev/download) / [GitHub Releases](https://github.com/stablyai/orca/releases) から DMG をダウンロード（Apple Silicon は `orca-macos-arm64.dmg`、Intel は `orca-macos-x64.dmg`。どちらかは[パソコンの種類を確認する](02-setup-mac.md#パソコンの種類arm64--x64を確認する)で確認）。
 
 ### Windows
 
-[GitHub Releases](https://github.com/stablyai/orca/releases) から `.exe` セットアップをダウンロードして実行。
+[GitHub Releases](https://github.com/stablyai/orca/releases) から `.exe` セットアップをダウンロードして実行（x64 は `orca-windows-setup.exe`、arm64 は `orca-windows-setup-arm64.exe`。どちらかは[パソコンの種類を確認する](03-setup-windows.md#パソコンの種類arm64--x64を確認する)で確認）。
 
 > Windows 向けの修正が RC（リリース候補）版にだけ入っている時期があります。安定版で不具合がある場合は Releases ページで最新の RC を確認してください。
 
