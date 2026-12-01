@@ -1,5 +1,5 @@
 <!-- nav-top -->
-[目次](../README.md#読む順番) ＞ ② AI と仕事をする ＞ **08 AGENTS.md の書き方**
+[目次](../README.md#目次全ページ) ＞ ② AI と仕事をする ＞ **08 AGENTS.md の書き方**
 <!-- /nav-top -->
 
 # AGENTS.md の書き方（ベストプラクティスと Tips）
@@ -249,6 +249,6 @@ AGENTS.md に書いてあるルールを、3行で要約して
 ---
 
 <!-- nav-bottom -->
-| ← 前へ: [07 AI への頼み方のコツ](07-how-to-ask.md) | [目次](../README.md#読む順番) | 次へ: [09 アプリ・サイトを作る](09-build-projects.md) → |
+| ← 前へ: [07 AI への頼み方のコツ](07-how-to-ask.md) | [目次](../README.md#目次全ページ) | 次へ: [09 アプリ・サイトを作る](09-build-projects.md) → |
 |:---|:---:|---:|
 <!-- /nav-bottom -->

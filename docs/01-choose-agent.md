@@ -1,5 +1,5 @@
 <!-- nav-top -->
-[目次](../README.md#読む順番) ＞ ① はじめる ＞ **01 AI エージェントの選び方**
+[目次](../README.md#目次全ページ) ＞ ① はじめる ＞ **01 AI エージェントの選び方**
 <!-- /nav-top -->
 
 # AI エージェントの選び方
@@ -160,6 +160,6 @@ flowchart TD
 ---
 
 <!-- nav-bottom -->
-| ← 前へ: [00 はじめに](00-basics.md) | [目次](../README.md#読む順番) | 次へ: [02 Mac セットアップ](02-setup-mac.md) / [03 Windows セットアップ](03-setup-windows.md) → |
+| ← 前へ: [00 はじめに](00-basics.md) | [目次](../README.md#目次全ページ) | 次へ: [02 Mac セットアップ](02-setup-mac.md) / [03 Windows セットアップ](03-setup-windows.md) → |
 |:---|:---:|---:|
 <!-- /nav-bottom -->

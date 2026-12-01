@@ -1,5 +1,5 @@
 <!-- nav-top -->
-[目次](../README.md#読む順番) ＞ ③ 作る ＞ **09 アプリ・サイトを作る**
+[目次](../README.md#目次全ページ) ＞ ③ 作る ＞ **09 アプリ・サイトを作る**
 <!-- /nav-top -->
 
 # アプリ・サイトを作る（フォルダの管理）
@@ -142,6 +142,6 @@ Obsidian の保管庫を作る場合は、`new-project` を `obsidian-vault`、`
 ---
 
 <!-- nav-bottom -->
-| ← 前へ: [08 AGENTS.md の書き方](08-agents-md.md) | [目次](../README.md#読む順番) | 次へ: [10 便利ツール](10-tools.md) → |
+| ← 前へ: [08 AGENTS.md の書き方](08-agents-md.md) | [目次](../README.md#目次全ページ) | 次へ: [10 便利ツール](10-tools.md) → |
 |:---|:---:|---:|
 <!-- /nav-bottom -->
