@@ -228,10 +228,30 @@ copilot
 git --version
 ```
 
-続けて、入れたエージェントのコマンドを実行します（Claude Code なら `claude --version`、Codex なら `codex --version`、Antigravity なら `agy --help`、GitHub Copilot なら `copilot --version`）。
+続けて、入れたエージェントのコマンドを実行します。バージョン（数字）や使い方が表示されれば OK です。
+
+Claude Code：
 
 ```powershell
 claude --version
+```
+
+Codex：
+
+```powershell
+codex --version
+```
+
+Antigravity：
+
+```powershell
+agy --help
+```
+
+GitHub Copilot（**PowerShell 7** のタブで実行します）：
+
+```powershell
+copilot --version
 ```
 
 ここまでできれば、AI 駆動開発を始められます。次は [04-orca.md](04-orca.md) へ進みます。
@@ -264,6 +284,12 @@ winget install --id GitHub.cli -e
 ```powershell
 gh auth login
 gh auth setup-git
+```
+
+ログインできたか確認します。
+
+```powershell
+gh auth status
 ```
 
 3. 変更履歴のメールアドレスを、GitHub の非公開用アドレスに変更（公開リポジトリでメールアドレスを出さないため）

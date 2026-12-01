@@ -12,7 +12,7 @@
 
 このガイドの基本の使い方（[AI 仕事部屋](05-ai-workroom.md)）で必要なのは、次のことだけです。
 
-1. **インストールと初期設定**（このページの 1・2）
+1. **インストールと初期設定**（このページの 1 と、2 の「必ずやること」）
 2. **フォルダを登録して、そのフォルダでエージェントを起動する**（このページの 3）
 3. **このガイドを手元に置いて登録し、AI に案内してもらう**（このページの 4）。次の 05 はこの状態から始めます
 
@@ -62,24 +62,33 @@ brew install --cask stablyai/orca/orca
 
 ## 2. 初期設定
 
-1. Orca を起動
-2. 使うエージェントがインストール済みであることを確認
+### 必ずやること
+
+1. Orca を起動します
+2. 入れたエージェントが Orca から見えているか確かめます。ターミナルで次を実行し、入れたエージェントの ID（例: `claude` / `codex` / `antigravity`）が表示されれば OK です
    ```zsh
    orca agent installed
    ```
-   表示された ID（例: `claude` / `codex` / `antigravity`）を、後で `--agent` に指定します。
-   `orca` コマンドが使えない場合は、Orca の設定から CLI をインストールしてください。
-3. Orca のスキルを各エージェントに入れておくと、エージェント自身が Orca を操作できるようになります
-   ```zsh
-   orca skills install --all
-   ```
-4. **作業フォルダ（worktree）の保存先を設定します**。[ディレクトリ構成](09-build-projects.md#1-推奨ディレクトリ構成)に合わせるため、Orca の設定（Settings）で次のようにします
-   - ワークスペースの保存先（Workspace directory）: `~/orca/workspaces`（Windows は `C:\dev\orca\workspaces`）
-   - プロジェクトごとにフォルダを分ける設定（Nest workspaces）: オン
+   `orca` コマンドが使えない場合は、Orca の設定から CLI をインストールしてください。表示されない場合は、[02](02-setup-mac.md) / [03](03-setup-windows.md) の「動作確認」でエージェントが起動するか確かめます
 
-   これで、worktree が `orca/workspaces/<プロジェクト名>/<作業名>/` に作られます。
+### やっておくと便利（任意）
 
-   > 設定項目の名前は、Orca のバージョンによって違う場合があります（要確認）。見つからない場合は、Orca の設定画面で「workspace」と検索してください。
+Orca のスキルを各エージェントに入れておくと、エージェント自身が Orca を操作できるようになります（「worktree を作って」と頼むなど）。
+
+```zsh
+orca skills install --all
+```
+
+### アプリ・サイトを作るときだけ
+
+worktree（このあとの 5 で説明）を使うときに、**作業フォルダの保存先を設定します**。[ディレクトリ構成](09-build-projects.md#1-推奨ディレクトリ構成)に合わせるため、Orca の設定（Settings）で次のようにします。AI 仕事部屋だけを使う間は、設定しなくて大丈夫です。
+
+- ワークスペースの保存先（Workspace directory）: `~/orca/workspaces`（Windows は `C:\dev\orca\workspaces`）
+- プロジェクトごとにフォルダを分ける設定（Nest workspaces）: オン
+
+これで、worktree が `orca/workspaces/<プロジェクト名>/<作業名>/` に作られます。
+
+> 設定項目の名前は、Orca のバージョンによって違う場合があります（要確認）。見つからない場合は、Orca の設定画面で「workspace」と検索してください。
 
 ## 3. フォルダ（プロジェクト）を登録する
 
