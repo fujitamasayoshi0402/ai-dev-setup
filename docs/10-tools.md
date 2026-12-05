@@ -167,8 +167,7 @@ Shottr で撮った画像を開いたところ。上のボタンで、文字や�
 
 **Raycast**
 
-- [【無料】Macの神アプリが遂にWindowsに！絶対に使うべき神アプリ『Raycast』の機能・魅力・使い方を徹底解説します](https://www.youtube.com/watch?v=zBMVHUTuVsQ)（ウェブマニア・約12分・2026年4月）
-- [”Raycast”使ってる？これぞMacの必須ツールです！](https://www.youtube.com/watch?v=x_xxGoVEFy0)（地方の鷹・約16分・2025年1月）
+- [【効率厨界隈】いま世界で一番キテいる生産性爆上げツール「Raycast」の魅力とおすすめ機能12選。](https://www.youtube.com/watch?v=nhjlJk6ryB0)（TECH WORLD・約27分・2026年9月）
 
 **Alfred**
 
