@@ -161,6 +161,27 @@ Shottr で撮った画像を開いたところ。上のボタンで、文字や�
 - **エラー画面は Shottr で撮って、そのまま AI に貼る**（画像を読めるエージェントが多い）
 - **ウィンドウ整列**で「左: エージェント / 右: エディタ」の配置をショートカット1つで作る
 
+#### 使い方の動画（日本語）
+
+動きを見たほうがわかりやすい人向けに、YouTube の解説動画を紹介します。このガイドとは別の人が作った動画なので、画面や機能が今のバージョンと違うことがあります（2026年12月時点で公開を確認）。
+
+**Raycast**
+
+- [【無料】Macの神アプリが遂にWindowsに！絶対に使うべき神アプリ『Raycast』の機能・魅力・使い方を徹底解説します](https://www.youtube.com/watch?v=zBMVHUTuVsQ)（ウェブマニア・約12分・2026年4月）
+- [”Raycast”使ってる？これぞMacの必須ツールです！](https://www.youtube.com/watch?v=x_xxGoVEFy0)（地方の鷹・約16分・2025年1月）
+
+**Alfred**
+
+- [作業効率がメチャクチャ上がる！Alfredの使い方徹底解説！初心者でもわかるように自分の使い方を解説しました！](https://www.youtube.com/watch?v=J34z8fS5iMo)（basara669_VLOG・約34分・2021年10月）
+- [エンジニアの必需品！ Mac 用便利ツール Alfred の紹介](https://www.youtube.com/watch?v=ujBpjIF3nq0)（やっすんが世界を変えるまで・約11分・2020年10月）
+
+**Clipy**
+
+- [Mac用アプリ『Clipy』の使い方とインストール方法を解説【作業効率化】](https://www.youtube.com/watch?v=RyJ5rRxEB3k)（レオ@PCブログ・約8分・2023年1月）
+- [Macユーザーなのに知らなかった！無料アプリ「Clipy」でコピペが激変する使い方【完全版】](https://www.youtube.com/watch?v=F1OCb0mD-rA)（チェンマイロングステイ・約11分・2026年4月）
+
+Alfred の動画は少し前のものです。今の Alfred は画面や機能が変わっていることがあります。Shottr は日本語の動画が見つからなかったため、[公式サイト](https://shottr.cc/)を見てください。
+
 ### Windows
 
 | アプリ | 主な使い方 |
