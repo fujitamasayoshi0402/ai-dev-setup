@@ -137,7 +137,7 @@ flowchart TD
 
 画面の例です（公式サイトの画面は [02-setup-mac.md](02-setup-mac.md#6-効率化アプリ任意おすすめ) にあります）。
 
-Raycast を開いたところ。上の欄に文字を入れて、アプリやコマンドを探します：
+Raycast を開くと出てくる検索欄。ここに文字を入れて、アプリやコマンドを探します：
 
 ![Raycast の検索画面](images/10-raycast-search.png)
 
