@@ -135,6 +135,24 @@ flowchart TD
 | **Shottr** | スクリーンショットを撮って、注釈・モザイク・OCR（画像内の文字のコピー）ができる。エラー画面を AI に渡すときに便利 |
 | **Clipy** | 無料のクリップボード履歴アプリ。ショートカット（キーは設定で決める）で、過去にコピーした文章を一覧から選んで貼り付けられる。よく使う文章を**スニペット**としてフォルダ分けして登録できる。Raycast や Alfred と一緒に使ってもよい |
 
+画面の例です（公式サイトの画面は [02-setup-mac.md](02-setup-mac.md#6-効率化アプリ任意おすすめ) にあります）。
+
+Raycast を開くと出てくる検索欄。ここに文字を入れて、アプリやコマンドを探します：
+
+![Raycast の検索画面](images/10-raycast-search.png)
+
+Raycast のスニペット登録画面。Name に名前、Snippet によく使う文章を入れて保存します：
+
+![Raycast のスニペット登録画面](images/10-raycast-snippet.png)
+
+Alfred で「Terminal」と入力したところ。Enter でターミナルが開きます：
+
+![Alfred の検索画面](images/10-alfred-search.png)
+
+Shottr で撮った画像を開いたところ。上のボタンで、文字や枠、手書きの線などを書き込めます：
+
+![Shottr の編集画面](images/10-shottr-editor.png)
+
 おすすめの使い方：
 
 - **よく使うプロンプトをスニペットに登録**しておく（例: `;rv` → 「この変更をレビューして、問題点を箇条書きで」）。Clipy なら「レビュー用」「調べもの用」のようにフォルダ分けしておくと選びやすい
@@ -142,6 +160,27 @@ flowchart TD
 - **パスワードや API キーをコピーしたあとは、クリップボード履歴から消す**。履歴に残ったままだと、うっかり AI に貼り付けてしまうことがある（Clipy・Raycast・Windows の `Win + V` のどれでも同じ）
 - **エラー画面は Shottr で撮って、そのまま AI に貼る**（画像を読めるエージェントが多い）
 - **ウィンドウ整列**で「左: エージェント / 右: エディタ」の配置をショートカット1つで作る
+
+#### 使い方の動画（日本語）
+
+動きを見たほうがわかりやすい人向けに、YouTube の解説動画を紹介します。このガイドとは別の人が作った動画なので、画面や機能が今のバージョンと違うことがあります（2026年12月時点で公開を確認）。
+
+**Raycast**
+
+- [【効率厨界隈】いま世界で一番キテいる生産性爆上げツール「Raycast」の魅力とおすすめ機能12選。](https://www.youtube.com/watch?v=nhjlJk6ryB0)（TECH WORLD・約27分・2026年9月）
+- [【無料】Macの神アプリが遂にWindowsに！絶対に使うべき神アプリ『Raycast』の機能・魅力・使い方を徹底解説します](https://www.youtube.com/watch?v=zBMVHUTuVsQ)（ウェブマニア・約12分・2026年4月。Windows 版の紹介もあり）
+
+**Alfred**
+
+- [作業効率がメチャクチャ上がる！Alfredの使い方徹底解説！初心者でもわかるように自分の使い方を解説しました！](https://www.youtube.com/watch?v=J34z8fS5iMo)（basara669_VLOG・約34分・2021年10月）
+- [エンジニアの必需品！ Mac 用便利ツール Alfred の紹介](https://www.youtube.com/watch?v=ujBpjIF3nq0)（やっすんが世界を変えるまで・約11分・2020年10月）
+
+**Clipy**
+
+- [Mac用アプリ『Clipy』の使い方とインストール方法を解説【作業効率化】](https://www.youtube.com/watch?v=RyJ5rRxEB3k)（レオ@PCブログ・約8分・2023年1月）
+- [Macユーザーなのに知らなかった！無料アプリ「Clipy」でコピペが激変する使い方【完全版】](https://www.youtube.com/watch?v=F1OCb0mD-rA)（チェンマイロングステイ・約11分・2026年4月）
+
+Alfred の動画は少し前のものです。今の Alfred は画面や機能が変わっていることがあります。Shottr は日本語の動画が見つからなかったため、[公式サイト](https://shottr.cc/)を見てください。
 
 ### Windows
 

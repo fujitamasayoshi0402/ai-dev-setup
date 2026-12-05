@@ -275,6 +275,24 @@ copilot --version
 | [Shottr](https://shottr.cc/) | スクリーンショット。注釈・モザイク・画像内の文字のコピー（OCR）ができる |
 | [Clipy](https://clipy-app.com/) | 無料のクリップボード履歴。過去にコピーした文章を呼び出せる。よく使う文章（スニペット）も登録できる |
 
+公式サイトは次のような画面です。ダウンロードするときの目印にしてください（見た目は更新されることがあります）。
+
+Raycast（raycast.com）：
+
+![Raycast の公式サイト](images/02-raycast-site.png)
+
+Alfred（alfredapp.com）：
+
+![Alfred の公式サイト](images/02-alfred-site.png)
+
+Shottr（shottr.cc）：
+
+![Shottr の公式サイト](images/02-shottr-site.png)
+
+Clipy（clipy-app.com）。下の青い部分の画像が、Clipy のメニュー（コピーの履歴とスニペット）の例です：
+
+![Clipy の公式サイト](images/02-clipy-site.png)
+
 使い方は [10-tools.md](10-tools.md#効率化アプリ) を参照してください。
 
 ---
