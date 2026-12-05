@@ -25,7 +25,7 @@ flowchart TD
     orca --> projects["projects<br>本体を置く"]
     orca --> workspaces["workspaces<br>Orca の作業用"]
     projects --> guide["ai-dev-setup<br>このガイド"]
-    projects --> app["my-app<br>あなたの作品"]
+    projects --> app["my-workroom<br>AI 仕事部屋"]
     guide --> readme["README.md<br>ファイル"]
     guide --> docs["docs<br>フォルダ"]
     docs --> page["00-basics.md<br>このページ"]
