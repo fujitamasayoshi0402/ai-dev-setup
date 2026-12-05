@@ -45,7 +45,8 @@ my-app/
 
 | スキル | できること | 頼み方の例 |
 |---|---|---|
-| `create-from-template` | 雛形から新しいプロジェクトや保管庫を、正しい場所に作る | 「templates の new-project を使って my-app を作って」 |
+| `create-from-template` | 雛形（ガイドの雛形・自分の雛形）から新しいプロジェクトや保管庫を、正しい場所に作る | 「templates の new-project を使って my-app を作って」 |
+| `make-template` | 今あるプロジェクトや AI 仕事部屋を、自分の雛形にする（[09](09-build-projects.md#自分の雛形を作る)） | 「my-workroom を、shop-workroom という名前で雛形にして」 |
 | `import-skill` | 他のリポジトリのスキルを、安全確認したうえで取り込む | 「https://github.com/owner/repo のスキルを取り込んで」 |
 | `handoff` | 別のエージェントに作業を引き継ぐメモを作る・読む（[12-multi-agent.md](12-multi-agent.md#作業を引き継ぐ)） | 「別のエージェントに引き継ぐので、引き継ぎメモを作って」 |
 

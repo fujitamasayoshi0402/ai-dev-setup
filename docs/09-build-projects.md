@@ -10,7 +10,7 @@
 
 ## 1. 推奨ディレクトリ構成
 
-「元のリポジトリ（projects）」と「作業用 worktree（workspaces）」を分けて置きます。
+「元のリポジトリ（projects）」と「作業用 worktree（workspaces）」と「自分の雛形（templates）」を分けて置きます。3つのフォルダは、セットアップの「作業フォルダを作る」（[Mac](02-setup-mac.md#3-作業フォルダを作る) / [Windows](03-setup-windows.md#3-作業フォルダを作る)）で作ります。
 
 ```
 ~/orca/
@@ -19,12 +19,14 @@
 │   ├── my-app/               # 雛形 new-project から作ったプロジェクト
 │   ├── my-vault/             # 雛形 obsidian-vault から作った保管庫（任意）
 │   └── my-workroom/          # 雛形 ai-workroom から作った AI 仕事部屋（任意。本体でそのまま使う）
-└── workspaces/               # worktree（タスクごとの作業フォルダ）
-    ├── my-app/
-    │   ├── login-page/       # feature ブランチ
-    │   └── fix-header/
-    └── ai-dev-setup/
-        └── docs-add-tips/
+├── workspaces/               # worktree（タスクごとの作業フォルダ）
+│   ├── my-app/
+│   │   ├── login-page/       # feature ブランチ
+│   │   └── fix-header/
+│   └── ai-dev-setup/
+│       └── docs-add-tips/
+└── templates/                # 自分で作った雛形（→「自分の雛形を作る」）
+    └── shop-workroom/
 ```
 
 | ルール | 理由 |
@@ -125,6 +127,45 @@ AGENTS.md の「〇〇」の部分を、作りたいものに合わせて埋め�
 ```
 
 Obsidian の保管庫を作る場合は、`new-project` を `obsidian-vault`、`my-app` を `my-vault` に読み替えます（[14-obsidian-optional.md](14-obsidian-optional.md)）。AI 仕事部屋の作り方は [05-ai-workroom.md](05-ai-workroom.md) を参照してください。
+
+### 自分の雛形を作る
+
+使っているうちに「このプロジェクトの形を、次も使いたい」と思ったら、**自分の雛形**にできます（例: お店ごとに AI 仕事部屋を作る、同じ形のサイトを何度も作る）。
+
+Orca で `ai-dev-setup` を開き、エージェントに頼みます。手順はスキル `make-template` に書いてあります。
+
+```
+my-workroom を、shop-workroom という名前で雛形にして
+```
+
+```mermaid
+flowchart TD
+    src["元のプロジェクト<br>projects/my-workroom"] --> pick["① 入れるもの・入れないものを<br>一覧にして確認"]
+    pick --> copy["② コピーして、固有の内容を<br>「〇〇」に置き換える"]
+    copy --> check["③ 個人情報・秘密情報が<br>残っていないか確認"]
+    check --> save[("templates/shop-workroom<br>説明は TEMPLATE.md")]
+```
+
+雛形はほかのプロジェクトに何度もコピーされるので、次のものは入れません。
+
+| 入れないもの | 例 |
+|---|---|
+| 仕事の記録・受け取った資料 | AI 仕事部屋の `work/`・`inbox/` の中身（フォルダだけ残す） |
+| あなたやお店に固有の内容 | `about/` の中身や、`AGENTS.md` に書いた名前などは「〇〇」に戻す |
+| 秘密情報・個人用の設定 | `.env`、鍵のファイル、`CLAUDE.local.md` など |
+| Git の履歴・引き継ぎメモ | `.git/`、`HANDOFF.md` |
+
+作った雛形は、ガイドの雛形と同じ頼み方で使えます。
+
+```
+templates の shop-workroom を使って、cafe-workroom という名前で AI 仕事部屋を作って
+```
+
+- 自分の雛形は `orca/templates/` に保存されます。ガイドの `ai-dev-setup/templates/` には入れません（「このガイドを最新にして」のときに変更がぶつかるため）
+- ノウハウ（`knowhow/`）は、頼まない限り入れません。入れたい場合は「ノウハウも、お客さんの情報を消して入れて」と頼みます
+- 「どんな雛形がある？」と聞くと、ガイドの雛形と自分の雛形を一覧で見せてくれます
+
+> **「雛形」と「ひな形」**: このガイドでは、プロジェクトのフォルダ一式を「**雛形**（フォルダの雛形）」、AI 仕事部屋の `templates/` にある企画書などの形を「**ひな形**（書類のひな形）」と呼び分けています。
 
 ## 3. 権限設定の考え方
 

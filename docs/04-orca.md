@@ -6,7 +6,7 @@
 
 [Orca](https://github.com/stablyai/orca) は、**AI エージェントを画面から起動・管理する**ためのデスクトップアプリです。フォルダを登録して、ボタンからエージェントを起動できます。
 
-> **このページの前に**: [02 Mac セットアップ](02-setup-mac.md) または [03 Windows セットアップ](03-setup-windows.md) の「基本コース」で、Git と AI エージェントを入れておいてください。
+> **このページの前に**: [02 Mac セットアップ](02-setup-mac.md) または [03 Windows セットアップ](03-setup-windows.md) の「基本コース」で、Git と AI エージェントを入れ、作業フォルダ（`orca`）を作っておいてください。
 
 ## まず必要なのは2つだけ
 
@@ -126,12 +126,11 @@ Git で管理していない普通のフォルダは、最後に `--kind folder`
 
 ### 手元に置く
 
-[ディレクトリ構成](09-build-projects.md#1-推奨ディレクトリ構成)に合わせて、`orca/projects/` の下に置きます。ターミナルで次を実行します。
+セットアップで作った `orca/projects/` の下に置きます（[02](02-setup-mac.md#3-作業フォルダを作る) / [03](03-setup-windows.md#3-作業フォルダを作る) の「作業フォルダを作る」）。ターミナルで次を実行します。
 
 Mac：
 
 ```zsh
-mkdir -p ~/orca/projects ~/orca/workspaces
 cd ~/orca/projects
 git clone https://github.com/fujitamasayoshi0402/ai-dev-setup.git
 ```
@@ -139,7 +138,6 @@ git clone https://github.com/fujitamasayoshi0402/ai-dev-setup.git
 Windows：
 
 ```powershell
-mkdir C:\dev\orca\projects, C:\dev\orca\workspaces -Force
 cd C:\dev\orca\projects
 git clone https://github.com/fujitamasayoshi0402/ai-dev-setup.git
 ```

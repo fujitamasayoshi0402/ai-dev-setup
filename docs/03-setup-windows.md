@@ -8,7 +8,7 @@ Windows 10 / 11 で AI 駆動開発を始めるための手順です。**プロ�
 
 | コース | 対象 | 入れるもの |
 |---|---|---|
-| [基本コース](#基本コース全員) | 全員 | Git for Windows ＋ AIエージェント1つ ＋ Orca |
+| [基本コース](#基本コース全員) | 全員 | Git for Windows ＋ AIエージェント1つ ＋ 作業フォルダ ＋ Orca |
 | [ステップアップ](#ステップアップ) | バックアップ・共有もしたい人 | GitHub アカウント、GitHub CLI |
 | [開発者向け](#開発者向け) | Web アプリなどを本格的に作る人 | Node.js、ripgrep / jq、WSL2、エディタ |
 
@@ -214,7 +214,34 @@ copilot
 - 実行したら、**ターミナルを閉じて開き直して**ください
 - このコマンドは**1回だけ**実行します（くり返すと、同じ場所が何度も登録されてしまいます）
 
-### 3. Orca を入れる
+### 3. 作業フォルダを作る
+
+これから作るもの（このガイド・AI 仕事部屋・アプリなど）を置く場所を、先に作っておきます。**どこに何を置くか迷わない**ように、このガイドでは次の形にそろえます。
+
+```
+C:\dev\orca\
+├── projects\       本体を置く（このガイド・AI 仕事部屋・作ったアプリ）
+├── workspaces\     Orca が自動で作る作業フォルダ（自分では触らない）
+└── templates\      自分で作った雛形（最初は空。あとで AI が作る）
+```
+
+> Windows では、ユーザー名に日本語や空白が入っていてもトラブルにならないように、ホームフォルダではなく `C:\dev\orca` に置きます。
+
+次のコマンドで、3つのフォルダをまとめて作ります（すでにあっても大丈夫です）。
+
+```powershell
+mkdir C:\dev\orca\projects, C:\dev\orca\workspaces, C:\dev\orca\templates -Force
+```
+
+エクスプローラーで確かめます。`C:\dev` が開き、`orca` フォルダがあれば OK です。
+
+```powershell
+explorer C:\dev
+```
+
+> `orca` フォルダを右クリックして「クイック アクセスにピン留めする」を選んでおくと、次からすぐに開けます。
+
+### 4. Orca を入れる
 
 [onOrca.dev/download](https://onorca.dev/download) または [GitHub Releases](https://github.com/stablyai/orca/releases) から Windows 版（`.exe`）をダウンロードして実行します。[パソコンの種類](#パソコンの種類arm64--x64を確認する)に合うものを選びます（GitHub Releases では、x64 は `orca-windows-setup.exe`、arm64 は `orca-windows-setup-arm64.exe`）。
 
@@ -222,7 +249,7 @@ copilot
 
 使い方は [04-orca.md](04-orca.md) を参照してください。
 
-### 4. 動作確認
+### 5. 動作確認
 
 ```powershell
 git --version
@@ -256,7 +283,7 @@ copilot --version
 
 ここまでできれば、AI 駆動開発を始められます。次は [04-orca.md](04-orca.md) へ進みます。
 
-### 5. 効率化アプリ（任意・おすすめ）
+### 6. 効率化アプリ（任意・おすすめ）
 
 | アプリ | 用途 |
 |---|---|
