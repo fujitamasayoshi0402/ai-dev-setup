@@ -43,6 +43,7 @@
 | 「〇〇を雛形にして」「自分用の雛形を作って」 | スキル `make-template`（`.agents/skills/make-template/SKILL.md`）の手順に従う。保存先は `orca/templates/`（ガイドの `templates/` には入れない） |
 | 「〇〇のスキルを取り込んで」 | スキル `import-skill`（`.agents/skills/import-skill/SKILL.md`）の手順に従う。取り込み先は利用者のプロジェクトにし、このガイド本体には入れない（入れる場合は了承を得る） |
 | 「引き継ぎメモを作って」「HANDOFF.md を読んで続けて」 | スキル `handoff`（`.agents/skills/handoff/SKILL.md`）の手順に従う |
+| 「仕事で使いたい」「会社の資料を AI に渡してもいい？」 | `docs/01-choose-agent.md` の「仕事で使う場合」と、`docs/07-how-to-ask.md` の「AI に渡してよい情報・渡さない情報」に沿って答える。会社のルールが優先であることと、わからない情報はわかるまで渡さないことを伝える |
 | 「AGENTS.md の書き方を教えて」「AGENTS.md を見直して」 | `docs/08-agents-md.md` のチェックリストと「よくある失敗」に沿って説明・指摘する。見直しでは、実在しないコマンドやフォルダがないかも確認する |
 | 「このガイドを最新にして」 | `git worktree list` の最初の行で本体（`main`）の場所を確認し、**本体で**更新する。本体に未コミットの変更がないか確認してから `git pull` する（変更があれば先に利用者に確認する）。今いるのが worktree の場合は古いままなので、更新後は本体か、新しく作った worktree で読み進めるよう伝える |
 
