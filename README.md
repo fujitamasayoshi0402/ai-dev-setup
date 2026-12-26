@@ -21,15 +21,28 @@ Claude Code・Codex・Antigravity・GitHub Copilot など、特定の AI に依�
 **全体の流れ**
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart TD
-    s1["① はじめる（全員）<br>00 → 01 →<br>02 または 03 → 04<br>ここで準備が終わる"]
-    s2["② AI と仕事をする（全員）<br>05 → 06 → 07 → 08<br>05 で AI に1つ仕事を頼む"]
-    s3["③ 作る（アプリ・サイト）<br>09"]
-    s4["④ 広げる<br>10 〜 14"]
+    s1["`**① はじめる（全員）**
+    00 → 01 → 02 または 03 → 04
+    ここで準備が終わる`"]
+    s2["`**② AI と仕事をする（全員）**
+    05 → 06 → 07 → 08
+    05 で AI に1つ仕事を頼む`"]
+    s3["`**③ 作る**
+    09 アプリ・サイト`"]
+    s4["`**④ 広げる**
+    10 〜 14`"]
     s1 --> s2
-    s2 -- "作りたくなったら" --> s3
-    s2 -- "必要になったら" --> s4
+    s2 -. "作りたくなったら" .-> s3
+    s2 -. "必要になったら" .-> s4
+    classDef must fill:#e7f0ff,stroke:#2f6fde,stroke-width:2px,color:#13294b
+    classDef opt fill:#f6f7f9,stroke:#8a94a6,stroke-width:1px,stroke-dasharray:5 3,color:#333
+    class s1,s2 must
+    class s3,s4 opt
 ```
+
+> 青い枠は**全員が読む**段階、点線の枠は**必要になったときに読む**段階です。
 
 ## このガイドでできること
 
